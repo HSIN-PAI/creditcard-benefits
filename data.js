@@ -7,7 +7,7 @@ window.CARD_DATA = {
     meta: {
         title: "2026 下半年信用卡權益百科",
         period: "2026/07/01 - 2026/12/31",
-        updated: "2026-09-30"
+        updated: "2026-12-11"
     },
     cards: [
         {
@@ -15,17 +15,17 @@ window.CARD_DATA = {
             name: "CUBE 卡",
             tags: ["全聯", "百貨", "日本", "AI", "蝦皮", "旅遊"],
             rate: "2% ~ 3.3%",
-            note: "權益自選、指定通路實質無上限。⚠️ 9 月查證：集精選疑降為 2%（待官方確認）；LINE Pay 領券至 10/31，11 月後未公告。",
+            note: "權益自選、指定通路實質無上限。12/11 查證：集精選 2% 官方確認（不分等級）；LINE Pay 領券 11 月起無檔期；2027 上半年未公告。",
             validThrough: "2026-12-31",
             officialUrl: "https://www.cathay-cube.com.tw/cathaybk/personal/product/credit-card/cards/cube-list",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
-                title: "💡 2026/9/30 查證重點：",
+                title: "💡 2026/12/11 查證重點：",
                 items: [
-                    "<span class='highlight'>集精選疑已降為 2%</span>（部落格資訊；官方主頁反爬無法直接驗證，以官方公告為準）。玩數位/趣旅行/樂饗購維持 3%。",
-                    "Level 2 (3%) 條件「月度動態調整」：需國泰帳戶自扣或以 CUBE App 繳本行卡費，每月底前 3 個工作日完成設定，次月適用。Level 3 (3.3%) 為財管會員。",
-                    "<span class='highlight'>LINE Pay</span> 平常僅 0.3%！領券制（0.3%+1.7%=2%）<span class='highlight'>至 10/31，11 月後未公告</span>，11 月初留意新檔期。",
-                    "下半年另新增台塑家 2%、全支付 2% 權益（部落格資訊）。"
+                    "<span class='highlight'>集精選 2% 官方頁已直接確認</span>（L1/L2/L3 不分等級一律 2%）；通路含充電停車（U-POWER/EVOASIS 等）、全聯實體（<span class='highlight'>不含大全聯</span>）。玩數位/趣旅行/樂饗購維持 L2 3%。",
+                    "<span class='highlight'>LINE Pay 領券 10/31 到期後無新檔期</span>（11–12 月官方活動頁查無），LINE Pay 目前僅 0.3%。",
+                    "8/3 起新增「固定回饋」方案：一般 1.2%／海外實體 2.5%（期間限切換一次，與指定通路方案互斥）。",
+                    "<span class='highlight'>2027 上半年權益未公告</span>（往年 12 月下旬公布，近兩週留意）。⚠️ 已公告 2027 起<span class='highlight'>小樹點轉哩程大貶</span>：長榮 300→380 點/千哩、華航→1,000 點/千哩（媒體引官方）。"
                 ]
             },
             caps: [
@@ -50,23 +50,23 @@ window.CARD_DATA = {
             name: "Richart 卡（原 @GoGo）",
             tags: ["LINE Pay", "台新Pay", "蝦皮", "momo", "網購", "超商", "手搖", "AI"],
             rate: "3.3% ~ 10%",
-            note: "好評延長！7+1 大方案權益延至 2027/12/31，Chill刷 10% 轉常設方案、數趣刷通路大擴充。⚠️ LINE Pay 領券 3.8% 已於 9/30 截止。",
+            note: "7+1 大方案權益至 2027/12/31。✅ LINE Pay 領券 3.8% Q4 回歸（至 12/31）；保費 1.3% 免切換。切換窗口 2027 待確認。",
             validThrough: "2027-12-31",
             officialUrl: "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg047/card001/",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
-                title: "💡 2026/9/30 查證重點：",
+                title: "💡 2026/12/11 查證重點：",
                 items: [
-                    "權益<span class='highlight'>好評延長至 2027/12/31</span>（原 2027/3/31）；方案切換窗口現開放至 2026/12/31。",
-                    "<span class='highlight'>LINE Pay 領券 +1.5%（合計 3.8%）只發 7–9 月券，已截止</span>，Q4 未公告，LINE Pay 目前僅 2.3%。",
+                    "<span class='highlight'>LINE Pay 領券 Q4 已回歸（10/1–12/31）</span>：Richart Life 領券 +1.5% 合計 3.8%，每月上限 500 點、限量 25 萬張（12 月券 11/30 起領），需台新帳戶扣繳。",
+                    "消費適用至 2027/12/31，但<span class='highlight'>方案切換窗口官方只寫到 2026/12/31</span>，2027 年切換窗口待確認。",
                     "天天刷魔鬼細節：全家/7-11 <span class='highlight'>限台新 Pay 綁定</span>才有 3.3%，實體卡或 LINE Pay 刷超商 = 0 回饋。",
-                    "LINE Pay 只適用 Chill刷/Pay著刷/假日刷；<span class='highlight'>街口、全支付、OPEN錢包一律不適用加碼</span>。",
-                    "需 <span class='highlight'>Richart 帳戶自扣</span>才有 LEVEL 2（未設定僅 0.3%）；新戶核卡 60 天試用。"
+                    "LINE Pay 只適用 Chill刷/Pay著刷/假日刷；<span class='highlight'>街口、全支付、OPEN錢包一律不適用加碼</span>（全盈+Pay 2.3% 已入 Pay著刷）。",
+                    "需 <span class='highlight'>Richart 帳戶自扣</span>才有 LEVEL 2（未設定僅 0.3%）；保費 1.3% 免切換；10/1 起 Chill刷數位外掛新增 Pinkoi。"
                 ]
             },
             caps: [
                 { label: "主方案 (3.3%~10%)", detail: "回饋無點數上限，但每期加碼消費金額以「信用額度 + 30 萬」為限。日常使用視同<span class='highlight'>無上限</span>。" },
-                { label: "LINE Pay 領券加碼 (+1.5%)", detail: "<span class='highlight'>⛔ 已於 2026/9/30 截止</span>（Q4 未公告），LINE Pay 回到 2.3%。" }
+                { label: "LINE Pay 領券加碼 (+1.5%)", detail: "每戶每月上限 500 點。👉 <span class='highlight'>刷 NT$ 33,333/月 封頂</span>（Q4 回歸至 12/31，每月領券）。" }
             ],
             sections: [
                 {
@@ -86,10 +86,10 @@ window.CARD_DATA = {
             name: "eco 永續卡",
             tags: ["日本", "歐洲", "海外", "特斯拉", "Gogoro"],
             rate: "1% / 5% / 10%",
-            note: "國內外 1% 無上限。海外指定國 5%。下半年綠色消費上限調升（300→500 點/期）。",
+            note: "國內外 1% 無上限。海外指定國 5%。12/11 查證：續行至 12/31 無變動，2027 尚未公告。",
             validThrough: "2026-12-31",
             officialUrl: "https://www.dbs.com.tw/personal-zh/cards/dbs_eco/index.html",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "💡 2026 下半年變動：",
                 items: [
@@ -109,7 +109,7 @@ window.CARD_DATA = {
                         { label: "一般消費", text: "國內外 1% 現金積點無上限（含保費代扣、超商）。點數效期 18 個月，需登錄 i 客服兌換。" },
                         { label: "綠色 10%", text: "Tesla 充電、Gogoro 電池資費（含 PBGN）、星展支持之社會企業。" },
                         { label: "海外 5%", text: "日本、韓國、泰國、新加坡、美洲、歐洲實體門市感應/刷卡。" },
-                        { label: "限時活動", text: "海外餐飲最高 10% 刷卡金（9/1–12/31，需留意細則）。" }
+                        { label: "限時活動", text: "海外餐飲最高 10% 刷卡金（9/1–12/31，單筆/單日上限 NT$300、每月 NT$1,000，需每月登錄）。" }
                     ]
                 }
             ]
@@ -122,10 +122,11 @@ window.CARD_DATA = {
             note: "結構延續上半年：LINE Pay 2%、偶數日指定通路 +5%、海外 3% 無上限。需電子帳單 + 綁 LINE Pay。",
             validThrough: "2026-12-31",
             officialUrl: "https://activity.ubot.com.tw/2026LaiDianCard/index.htm",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "💡 必要條件：",
                 items: [
+                    "<span class='highlight'>2027 年度權益尚未公告</span>（12/11 查證：2027 活動頁還是 404；聯邦慣例 12 月下旬公告，屆時監測網址要換 2027LaiDianCard）。",
                     "須申辦<span class='highlight'>電子化帳單</span>且卡片成功<span class='highlight'>綁定 LINE Pay</span>，才享各項加碼。",
                     "各加碼有單筆滿 NT$100 門檻。",
                     "偶數日（每月 2、4、6…日）於指定通路刷 LINE Pay 再 +5%（麥當勞、星巴克、王品、屈臣氏、IKEA、NIKE 等 50+ 家）。"
@@ -155,10 +156,10 @@ window.CARD_DATA = {
             name: "Gogoro Rewards",
             tags: ["Gogoro", "GoShare", "7-11", "全家", "高鐵"],
             rate: "4% / 15%",
-            note: "⚠️ 下半年電池資費大縮水：10% → 最高 4%（仍無上限）。GoShare 15%。夥伴通路 4%。",
-            validThrough: "2026-12-31",
+            note: "✅ 12/11 查證：官方已延長至 2027/6/30，內容不變。電池資費 4% 無上限、GoShare 15%、夥伴通路 4%。",
+            validThrough: "2027-06-30",
             officialUrl: "https://www.taishinbank.com.tw/TSB/personal/credit/intro/overview/cg042/card001/",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "⚠️ 2026 下半年權益縮水：",
                 items: [
@@ -187,33 +188,34 @@ window.CARD_DATA = {
         {
             bank: "玉山銀行",
             name: "U Bear 卡",
-            tags: ["網購", "LINE Pay", "新戶"],
-            rate: "1% / 3%",
-            note: "⚠️ 9/1 起大改版：指定訂閱 10% 已取消（訂閱平台明文排除）、行動支付加碼取消。只剩網購 3%。新權益至 2027/2/28。",
+            tags: ["網購", "訂閱", "ChatGPT", "Netflix"],
+            rate: "1% / 3% / 10%",
+            note: "網購 3%＋數位訂閱 10%（獨立專案，12/11 更正：9 月誤判為取消）。LINE Pay 5% 已於 11/30 結束無新檔期。權益至 2027/2/28。",
             validThrough: "2027-02-28",
             officialUrl: "https://event.esunbank.com.tw/credit/ubear/index.html",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
-                title: "⚠️ 2026/9/1 起新制：",
+                title: "💡 2026/12/11 查證（含 9 月誤判更正）：",
                 items: [
+                    "<span class='highlight'>數位訂閱 10% 仍在</span>（9 月誤讀為取消——官方寫「排除於網購回饋」是因為訂閱有自己的 10% 專案）：Netflix/ChatGPT/Gemini/Steam/Nintendo/PlayStation，上限 100 元/期，<span class='highlight'>限原平台直刷</span>（Google Play/PayPal 代扣不算；Gemini 請款名稱需為 Google One）。",
                     "基本回饋分級：帳單 e 化＋玉山帳戶自扣<span class='highlight'>兩者都綁 = 1%</span>；只綁一項 = 0.5%；<span class='highlight'>都沒綁 = 0%</span>。",
-                    "<span class='highlight'>訂閱 10% 已取消</span>，且 Netflix、ChatGPT、Gemini、Steam、Nintendo、PlayStation <span class='highlight'>明文排除</span>於網購回饋之外（只剩基本回饋最高 1%）。",
-                    "行動支付加碼取消：Apple Pay 等實體感應視為實體卡交易，不列入網購回饋。",
-                    "LINE Pay 另有獨立專案：單筆滿 NT$500 享 5% e point（月上限 500 點，<span class='highlight'>限 9/1–11/30</span>）。"
+                    "<span class='highlight'>LINE Pay 5% 專案已於 11/30 結束</span>，12 月無新檔期（LINE Pay 消費仍可走網購 3% 認列）。",
+                    "行動支付實體感應視為實體卡交易，不列入網購回饋。2027/3 起方案未公告。"
                 ]
             },
             caps: [
                 { label: "網路消費 (最高3%)", detail: "基本 1% + 加碼 2%（需帳單 e 化），加碼每期上限 150 元。👉 <span class='highlight'>刷 NT$ 7,500 封頂</span>（超過剩基本 1%）。" },
-                { label: "LINE Pay 專案 (5%)", detail: "單筆滿 NT$500，每月上限 500 點。👉 <span class='highlight'>刷 NT$ 10,000/月 封頂</span>（限 9/1–11/30）。" },
-                { label: "新戶限定 (10%)", detail: "9/1–11/30 核卡 60 天內：不限通路 10%（上限 300 元/月）＋三大通路 10%（歸戶上限 1,200 元）。" }
+                { label: "數位訂閱 (10%)", detail: "每期上限 100 元。👉 <span class='highlight'>刷 NT$ 1,000 封頂</span>（超過無回饋；限原平台直刷）。" },
+                { label: "LINE Pay 專案 (5%)", detail: "<span class='highlight'>⛔ 已於 2026/11/30 結束</span>，12 月無新檔期。" }
             ],
             sections: [
                 {
                     title: "權益內容（2026/9/1 – 2027/2/28）",
                     items: [
                         { label: "網購 3%", text: "網路消費加碼 2%＋基本 1%；行動支付實體感應不算網購。" },
-                        { label: "排除", text: "保費、超商、小額支付平台、指定數位訂閱平台（Netflix/ChatGPT/Gemini/Steam/Nintendo/PlayStation）不列入網購回饋。" },
-                        { label: "其他專案", text: "悠遊付最高 3%、中油 Pay 最高 6%、icash Pay 登錄 6% OPENPOINT（月上限 200 點）。" }
+                        { label: "訂閱 10%", text: "六大平台獨立專案（排除於網購計算因為走自己的 10%）；限原平台直刷。" },
+                        { label: "排除", text: "保費、超商、小額支付平台不列入網購回饋。" },
+                        { label: "其他專案", text: "悠遊付週五 2%（至 12/25）、中油直營加碼 3%、icash Pay 登錄 6% OPENPOINT（月上限 200 點）。" }
                     ]
                 }
             ]
@@ -223,10 +225,10 @@ window.CARD_DATA = {
             name: "DAWAY 卡",
             tags: ["LINE Pay", "海外", "新戶"],
             rate: "新戶 8~10% / 舊戶 2~4%",
-            note: "下半年新戶加碼放大：綁 LINE Pay 國內最高 8%、海外最高 10%！舊戶（DAWAY GO）國內 2%、海外 4%。",
+            note: "舊戶 GO 國內 2%、海外 4%。12/11 查證：核心權益至 12/31 無變動（每週監測異動=限時活動輪動：千日慶+3%、遊韓刷等依官網）；2027 尚未公告。",
             validThrough: "2026-12-31",
             officialUrl: "https://bank.sinopac.com/sinopacbt/personal/credit-card/introduction/bankcard/DAWAY.html",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "💡 2026 下半年加碼放大：",
                 items: [
@@ -255,10 +257,10 @@ window.CARD_DATA = {
             name: "DAWHO 大戶卡",
             tags: ["無腦刷", "全通路", "海外", "大戶"],
             rate: "3.5% ~ 6%",
-            note: "⚠️ 大戶門檻由 10 萬調升為 30 萬（有替代任務）。已取消指定通路制，加碼適用全通路一般消費。",
+            note: "⚠️ 大戶門檻 30 萬（7/1 起，有替代任務）。全通路一般消費加碼。12/11 查證：至 12/31 無變動，2027 尚未公告；大全聯不回饋（永豐全行）。",
             validThrough: "2026-12-31",
             officialUrl: "https://dawho.tw/hot/2026h2offer/",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "⚠️ 2026 下半年重點變動：",
                 items: [
@@ -287,10 +289,10 @@ window.CARD_DATA = {
             name: "幣倍卡",
             tags: ["海外", "Amazon", "日韓", "訂房", "外幣"],
             rate: "最高 6%",
-            note: "下半年改單一門檻（原兩級制取消），精選通路加碼上限固定 800 元/期。國外基礎 2% 無上限。",
+            note: "單一門檻制，精選通路 6%（加碼上限 800 元/期）。12/11 查證：至 12/31 無變動，2027 尚未公告。",
             validThrough: "2026-12-31",
             officialUrl: "https://bank.sinopac.com/sinopacBT/personal/credit-card/introduction/bankcard/dual-currency-card.html",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "💡 2026 下半年改制：",
                 items: [
@@ -324,20 +326,20 @@ window.CARD_DATA = {
             note: "全回饋 LINE POINTS。國內外 1% 無上限、海外實體 2.8%。電商/海外 5% 為限量登錄制。",
             validThrough: "2026-12-31",
             officialUrl: "https://www.ctbcbank.com/content/dam/minisite/long/creditcard/LINEPay/notice.html",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
-                title: "💡 2026 Q4 重點：",
+                title: "💡 2026/12/11 查證：",
                 items: [
-                    "「脆自遊」海外實體 5% <span class='highlight'>已於 9/30 到期</span>，官方頁無 Q4 場次；海外實體回到 2.8%（至 12/31）。",
+                    "海外實體 5% <span class='highlight'>Q4 以新檔回歸（10/1–12/31）</span>：「不限國別國外實體店 5%」，每週二 00:00 開放登錄（每週 3,000 名、總量 2 萬名）。",
                     "脆自遊項下 <span class='highlight'>Trip.com/Airbnb 5%、台灣虎航 10%</span> 持續至 12/31（每月 6 日限量登錄）。",
                     "需<span class='highlight'>綁定台灣 LINE Pay 帳號</span>；活動期間解綁或換手機型號可能喪失回饋資格。",
                     "海外 2.8% 限<span class='highlight'>實體面對面交易</span>（實體卡/Apple Pay/Google Pay），網路交易、條碼支付不適用。",
-                    "脆好購<span class='highlight'>每季需重新登錄</span>（每月 6 日 10:00 開放 8,000 名）。點數效期 180 天。"
+                    "脆好購<span class='highlight'>每季需重新登錄</span>（每月 6 日 10:00 開放 8,000 名）。<span class='highlight'>2027 上半年尚未公告</span>（慣例 12 月下旬，屆時複查）。"
                 ]
             },
             caps: [
                 { label: "海外實體 (2.8%)", detail: "1% + 加碼 1.8%，加碼<span class='highlight'>無上限</span>（7/1–12/31）。" },
-                { label: "脆自遊海外實體 (5%)", detail: "<span class='highlight'>⛔ 已於 2026/9/30 到期</span>，無 Q4 場次。" },
+                { label: "國外實體店 5% (Q4)", detail: "再加碼 2.2% 每歸戶上限 450 點。👉 加碼部分<span class='highlight'>刷 NT$ 20,455/季 封頂</span>（10/1–12/31，每週二登錄）。" },
                 { label: "Trip.com/Airbnb (5%)", detail: "加碼每季上限 100 點。👉 <span class='highlight'>刷 NT$ 2,500/季 封頂</span>（至 12/31，需登錄）。" },
                 { label: "台灣虎航 (10%)", detail: "加碼每季上限 200 點。👉 <span class='highlight'>刷 NT$ 2,222/季 封頂</span>（至 12/31，每月 6 日 13:00 登錄）。" },
                 { label: "脆好購電商 (5%)", detail: "淘寶/蝦皮/酷澎，加碼 4% 每季上限 100 點。👉 <span class='highlight'>刷 NT$ 2,500/季 封頂</span>（需登錄，每季重登）。" },
@@ -358,24 +360,24 @@ window.CARD_DATA = {
             bank: "台北富邦",
             name: "J 卡",
             tags: ["日本", "韓國", "泰國", "交通卡", "新戶"],
-            rate: "0.5% / 3%",
-            note: "⚠️ 日韓泰加碼 6% 與交通卡 10% 已於 9/30 到期，Q4 未公告。日韓泰基礎 3% 至 12/31，但需自扣或電子帳單否則僅 0.5%。",
+            rate: "3% / 最高6%",
+            note: "✅ Q4 加碼補公告：日韓泰實體 6%、日本交通卡 10% 延長至 12/31（各月有登錄時段）。2027 上半年尚未公告。",
             validThrough: "2026-12-31",
             officialUrl: "https://www.fubon.com/banking/Personal/credit_card/all_card/omiyage/omiyage.htm",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
-                title: "⚠️ 2026 Q4 重點：",
+                title: "💡 2026/12/11 查證：",
                 items: [
-                    "日韓泰實體加碼 6%、日本交通卡儲值 10% <span class='highlight'>已於 9/30 到期，Q4 續辦未公告</span>（富邦慣例常在季末後才公布，10 月中可再確認）。",
-                    "日韓泰基礎 3% <span class='highlight'>新增條件</span>：需設定富邦帳戶自扣或申請電子帳單（且取消實體帳單），否則僅 0.5%。",
-                    "<span class='highlight'>泰國基礎回饋已調為 3%</span>，與日韓相同（原為 1%）。",
-                    "國內一般 1% 同樣需電子帳單或自扣，排除超商、全聯、速食等。"
+                    "Q4 加碼<span class='highlight'>已補公告延長至 12/31</span>：日韓泰 6% 各月 20 日 16:00 起登錄（每季登錄一次即可）；交通卡 10% 各月 18 日起登錄。12 月場次 <span class='highlight'>12/20 開放</span>。",
+                    "日韓泰基礎 3% 需設定富邦帳戶自扣或電子帳單（且取消實體帳單），否則僅 0.5%；泰國基礎與日韓同為 3%。",
+                    "Q4 消費須 2027/1/15 前請款，回饋 2027/2 月底起發放。",
+                    "<span class='highlight'>2027 上半年權益尚未公告</span>（富邦慣例季末後補公告，1 月中複查）。"
                 ]
             },
             caps: [
                 { label: "日韓泰基礎 (3%)", detail: "<span class='highlight'>無上限</span>（至 12/31，需自扣或電子帳單）。" },
-                { label: "日韓泰實體 (最高6%)", detail: "<span class='highlight'>⛔ 已於 2026/9/30 到期</span>，Q4 未公告。" },
-                { label: "日本交通卡 (10%)", detail: "<span class='highlight'>⛔ 已於 2026/9/30 到期</span>，Q4 未公告。" },
+                { label: "日韓泰實體 (最高6%)", detail: "加碼 3% 每季每戶上限 NT$1,000。👉 <span class='highlight'>刷 NT$ 33,333/季 封頂</span>（至 12/31，需登錄、單筆滿千）。" },
+                { label: "日本交通卡 (10%)", detail: "加碼 7% 每戶上限 NT$200。👉 <span class='highlight'>儲值 NT$ 2,857/季 封頂</span>（至 12/31，Apple Pay 綁卡、單筆滿 2,000、需登錄）。" },
                 { label: "新戶 LINE Pay (10%)", detail: "核卡 60 天內，上限 NT$500。👉 <span class='highlight'>刷 NT$ 5,556 封頂</span>（需富邦帳戶自扣）。" }
             ],
             sections: [
@@ -395,10 +397,10 @@ window.CARD_DATA = {
             name: "Only 卡",
             tags: ["等級制", "保費", "紅利", "停發"],
             rate: "0.4% ~ 3.2%",
-            note: "⚠️ 已於 2026/9/1 終止發行，僅補發/到期才換 Unicard（無提前全面換發）。2026 全年權益不變：等級制最高 3.2%。",
+            note: "⚠️ 已於 2026/9/1 終止發行，僅補發/到期才換 Unicard。2026 權益至 12/31，2027 尚未公告（12/11 查證，Unicard 2027 也未公告）。",
             validThrough: "2026-12-31",
             officialUrl: "https://event.esunbank.com.tw/credit/1070615card_2/index.html",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "⚠️ 退場中（9/30 查證：權益照舊到年底）：",
                 items: [
@@ -429,14 +431,14 @@ window.CARD_DATA = {
             name: "Live+ 現金回饋卡",
             tags: ["餐飲", "百貨", "娛樂", "蝦皮"],
             rate: "3.88% ~ 5.88%",
-            note: "✅ 官方已公告辦法不變展延至 12/31。餐飲/購物/娛樂 3.88%，自扣＋精選國家餐飲最高 5.88%。⚠️ 第三方支付只有 0.88%。",
-            validThrough: "2026-12-31",
+            note: "✅ 官方再公告辦法不變展延至 2027/3/31。餐飲/購物/娛樂 3.88%，自扣＋精選國家餐飲最高 5.88%。⚠️ 第三方支付只有 0.88%。",
+            validThrough: "2027-03-31",
             officialUrl: "https://www.hsbc.com.tw/content/dam/hsbc/tw/docs/credit-cards/live-plus/cashback-cash-points-method.pdf",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
-                title: "💡 2026/9/30 查證：",
+                title: "💡 2026/12/11 查證：",
                 items: [
-                    "官方公告：<span class='highlight'>新活動辦法維持不變，有效期間 2026/10/1–12/31</span>。",
+                    "官方公告：<span class='highlight'>新活動辦法維持不變，有效期間 2027/1/1–2027/3/31</span>（連兩季原樣展延）。",
                     "限<span class='highlight'>實體卡/卡號直接結帳</span>：透過 LINE Pay、街口、Apple Pay 等支付僅 0.88%。",
                     "餐飲<span class='highlight'>排除 foodpanda、Uber Eats</span> 外送；<span class='highlight'>歐盟 27 國＋英國實體交易不回饋</span>。",
                     "點數 1 點=1 元刷卡金，亦可 1 點換 2 哩。自扣任務以前兩期帳單計算，設定 45 個工作天內生效。"
@@ -467,13 +469,13 @@ window.CARD_DATA = {
             note: "⚠️ 網購 5%、行動支付 5%、影音回饋均已移除！僅剩一般消費紅利 3 倍（約 0.6%）。9 月查證：活動期間為全年（至 12/31）。",
             validThrough: "2026-12-31",
             officialUrl: "https://www.hncb.com.tw/wps/portal/HNCB/card/introduce/bonus_feedback_card/card_sny",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "⚠️ 權益已大幅縮水：",
                 items: [
                     "網購 5%、行動支付 5%、影音（Netflix/Spotify）回饋已於 2025 年陸續<span class='highlight'>全數移除</span>。",
                     "紅利 3 倍需當期一般消費滿 NT$1,000（歸戶、正附卡合併），上限 3,000 點/期。",
-                    "9 月查證：官方頁活動期間 <span class='highlight'>2026/1/1–12/31</span>（原記 9/30 有誤）；「不含網路消費」現行活動頁未明列，保守沿用待人工複核。辦卡限持有 SnY 數位帳戶者。"
+                    "12/11 查證：活動至 12/31，<span class='highlight'>2027 尚未公告</span>。「不含網路消費」字樣已從活動條款消失，改依「一般消費定義」PDF（官網抓不到、未能驗證），引擎保守沿用排除、待人工開 PDF 或致電確認。辦卡限持有 SnY 數位帳戶者。"
                 ]
             },
             caps: [
@@ -495,10 +497,10 @@ window.CARD_DATA = {
             name: "Panda J 卡",
             tags: ["日本", "韓國", "泰國", "LINE Pay", "加油"],
             rate: "1.5% / 4%",
-            note: "日韓泰當地實體 4%、指定通路 3%（LINE Pay/街口/航空/加油/旅行社），免登錄。⚠️ 下半年加碼上限砍半。",
+            note: "日韓泰當地實體 4%、指定通路 3%（LINE Pay/街口/航空/加油/旅行社），免登錄。12/11 查證：權益照舊至 12/31，2027 尚未公告。",
             validThrough: "2026-12-31",
             officialUrl: "https://www.card.rakuten.com.tw/corp/ads/04.xhtml",
-            lastVerified: "2026-09-30",
+            lastVerified: "2026-12-11",
             warning: {
                 title: "💡 2026 下半年變動：",
                 items: [

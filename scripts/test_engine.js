@@ -70,12 +70,14 @@ const ctbcTaobao = r.results.find(x => x.card.id === "ctbc");
 ok(ctbcTaobao.capped && Math.abs(ctbcTaobao.reward - 150) < 0.01,
    `脆好購超封頂 blended = $150（實際 $${ctbcTaobao.reward}，capped=${ctbcTaobao.capped}）`);
 
-// ---- 訂閱：ChatGPT 3000（2026/9 起 U Bear 訂閱 10% 已取消，僅剩一般 1%）----
+// ---- 訂閱：ChatGPT 3000（12/11 更正：U Bear 數位訂閱 10% 為獨立專案仍在）----
 console.log("\n== ChatGPT 3000 ==");
 r = recommend("chatgpt 3000");
 console.log("  ", top(r));
 const ubear = r.results.find(x => x.card.id === "ubear");
-ok(ubear && ubear.rule.rate === 1, `U Bear 訂閱平台被排除，只剩一般 1%（實際 ${ubear ? ubear.rule.rate : "無"}%）`);
+// 1000*10% + 2000*0 = 100
+ok(ubear && ubear.rule.rate === 10 && Math.abs(ubear.reward - 100) < 0.01,
+   `U Bear 數位訂閱 10% 超頂 = $100（實際 ${ubear ? ubear.rule.rate + "% $" + ubear.reward : "無"}）`);
 const cubeGpt = r.results.find(x => x.card.id === "cube");
 ok(cubeGpt.rule.title === "玩數位", "CUBE 玩數位有匹配 ChatGPT");
 const richartGpt = r.results.find(x => x.card.id === "richart");
@@ -105,7 +107,8 @@ r = recommend("保費 50000");
 console.log("  ", top(r));
 const bibeiIns = r.results.find(x => x.card.id === "bibei");
 ok(bibeiIns && bibeiIns.rule.rate === 1.2, "幣倍保費 1.2% 匹配");
-ok(!r.results.find(x => x.card.id === "richart"), "Richart 保費被排除（不出現在結果）");
+const richartInsOld = r.results.find(x => x.card.id === "richart");
+ok(richartInsOld && richartInsOld.rule.title === "保費", "Richart 保費走專屬 1.3% 規則（非一般消費）");
 const ecoIns = r.results.find(x => x.card.id === "eco");
 ok(ecoIns && ecoIns.rule.rate === 1, "eco 含保費代扣 1%");
 
@@ -162,7 +165,22 @@ r = recommend("日本 5000");
 const fubonQ4 = r.results.find(x => x.card.id === "fubonj");
 ok(fubonQ4 && fubonQ4.rule.rate <= 6, `富邦日韓匹配 ${fubonQ4 ? fubonQ4.rule.rate : "無"}%（加碼 9/30 後自動失效退 3%）`);
 const hsbcDining = recommend("餐廳 1000").results.find(x => x.card.id === "hsbc");
-ok(hsbcDining && hsbcDining.rule.rate === 3.88, "滙豐餐飲 3.88% 展延至 12/31 有效");
+ok(hsbcDining && hsbcDining.rule.rate === 3.88, "滙豐餐飲 3.88% 展延（官方公告至 2027/3/31）");
+
+// ---- 2026/12/11 年底對帳新增 ----
+console.log("\n== 12/11 對帳新規則 ==");
+r = recommend("大全聯 2000");
+ok(!r.results.find(x => x.card.id === "dawho"), "大全聯被永豐全行排除（DAWHO 不出現）");
+const cubeBig = r.results.find(x => x.card.id === "cube");
+ok(!cubeBig || cubeBig.rule.title !== "集精選", "CUBE 集精選不含大全聯");
+r = recommend("保費 50000");
+const richartIns = r.results.find(x => x.card.id === "richart");
+ok(richartIns && richartIns.rule.rate === 1.3, "Richart 保費 1.3% 免切換已入引擎");
+r = recommend("3000");
+const cubeFixed = r.results.find(x => x.card.id === "cube");
+ok(cubeFixed && cubeFixed.rule.rate === 1.2, "CUBE 固定回饋 1.2% 成為一般消費最佳方案");
+r = recommend("gogoro 1000");
+ok(r.results.find(x => x.card.id === "gogoro")?.rule.rate === 4, "Gogoro 電池 4% 有效（延長至 2027/6/30）");
 
 console.log(`\n========= 結果：${pass} 通過 / ${fail} 失敗 =========`);
 process.exit(fail ? 1 : 0);

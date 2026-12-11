@@ -44,6 +44,7 @@
         { id: "carrefour", name: "家樂福",      aliases: ["家樂福", "carrefour"], cats: ["supermarket"] },
         { id: "lopia",     name: "LOPIA",       aliases: ["lopia", "樂比亞"], cats: ["supermarket"] },
         { id: "costco",    name: "好市多",      aliases: ["好市多", "costco"], cats: ["supermarket"] },
+        { id: "pxbig",     name: "大全聯",      aliases: ["大全聯", "大潤發"], cats: ["supermarket"] },
         // 超商
         { id: "seven",     name: "7-11",        aliases: ["7-11", "711", "7-eleven", "seven", "小七", "統一超商"], cats: ["convenience"] },
         { id: "family",    name: "全家",        aliases: ["全家", "familymart", "family mart"], cats: ["convenience"] },
@@ -196,14 +197,25 @@
 
         // ===== 國泰 CUBE（Level 2 = 3%；方案擇一，需在 App 切換）=====
         {
-            // 2026/9/30 查證：部落格載集精選已降為 2%（官方主頁反爬無法直驗，保守採低值）
+            // 2026/12/11 官方頁直接驗證：集精選不分等級一律 2%（L1/L2/L3 皆同）
             card: "cube", title: "集精選", rate: 2.0, base: 0.3,
-            channels: ["pxmart", "carrefour", "lopia", "seven", "family", "cpc", "ikea"],
+            channels: ["pxmart", "carrefour", "lopia", "seven", "family", "cpc", "ikea", "tesla"],
             conditions: [
-                { tag: "切方案", text: "需在 CUBE App 將權益方案切到「集精選」（隨切隨生效）" },
-                { tag: "待確認", text: "2026/9 查證：集精選疑降為 2%（部落格資訊，官方頁反爬無法直驗）；實際以官方公告為準" },
-                { tag: "Level 2", text: "需國泰帳戶自扣或 CUBE App 繳本行卡費（月底前 3 個工作日設定，次月適用）" }
+                { tag: "切方案", text: "需在 CUBE App 將權益方案切到「集精選」（隨切隨生效）；通路含充電停車（U-POWER/EVOASIS 等）、全聯實體（不含大全聯）" },
+                { tag: "不分等級", text: "集精選 L1/L2/L3 一律 2%（2026/12/11 官方頁確認）" }
             ]
+        },
+        {
+            // 8/3 新增的替代方案：固定回饋（與其他方案互斥，期間限切換一次）
+            card: "cube", title: "固定回饋", rate: 1.2, general: true,
+            excludeCats: ["insurance"],
+            validFrom: "2026-08-03", validThrough: "2026-12-31",
+            conditions: [{ tag: "切方案", text: "固定回饋方案：一般 1.2%／海外實體 2.5%；2026/8/3–12/31 期間限切換一次，與指定通路方案互斥" }]
+        },
+        {
+            card: "cube", title: "固定回饋（海外）", rate: 2.5, scope: "overseas", general: true,
+            validFrom: "2026-08-03", validThrough: "2026-12-31",
+            conditions: [{ tag: "切方案", text: "固定回饋方案限海外實體；期間限切換一次，與指定通路方案互斥" }]
         },
         {
             card: "cube", title: "玩數位", rate: CUBE_RATE, base: 0.3,
@@ -255,14 +267,15 @@
             ]
         },
         {
+            // 2026/12/11 查證：Q4 領券回歸（10/1–12/31，每月 25 萬張、前月底開放）
             card: "richart", title: "Pay著刷（LINE Pay 領券）", rate: 3.8, base: 2.3,
             channels: ["linepay"],
-            cap: { spend: 33333, period: "月", text: "領券加碼 +1.5% 每月上限 500 點" },
-            validThrough: "2026-09-30",  // 只發 7–9 月券，10 月起未公告
+            cap: { spend: 33333, period: "月", text: "領券加碼 +1.5% 每戶每月上限 500 點" },
+            validThrough: "2026-12-31",
             conditions: [
-                { tag: "需領券", text: "LINE Pay 直刷 2.3%，需 App 領券再 +1.5% 才到 3.8%（券只發到 9 月，Q4 未公告）" },
+                { tag: "需領券", text: "LINE Pay 直刷 2.3%，Richart Life 領券再 +1.5% 到 3.8%（12 月券 11/30 起開放，每月限量 25 萬張）" },
                 { tag: "切方案", text: "需切到「Pay著刷」方案" },
-                { tag: "需自扣", text: "需 Richart 帳戶自扣（LEVEL 2）" }
+                { tag: "需自扣", text: "需台新帳戶扣繳（LEVEL 2）" }
             ]
         },
         {
@@ -304,6 +317,12 @@
                 { tag: "超商限台新Pay", text: "全家/7-11 需以台新 Pay 綁定支付才有 3.3%；實體卡或 LINE Pay 刷超商 = 0 回饋" },
                 { tag: "需自扣", text: "需 Richart 帳戶自扣（LEVEL 2）" }
             ]
+        },
+        {
+            card: "richart", title: "保費", rate: 1.3,
+            channels: ["insurance"],
+            validThrough: "2027-12-31",
+            conditions: [{ tag: "免切換", text: "保費 1.3% 免切換方案（2026/7/1–2027/12/31）" }]
         },
         {
             card: "richart", title: "一般消費", rate: 0.3, general: true,
@@ -379,27 +398,32 @@
         {
             card: "gogoro", title: "電池資費", rate: 4.0,
             channels: ["gogoro"],
-            conditions: [{ tag: "指定管道", text: "需 Gogoro 官網/App/Wallet 刷卡或自扣（下半年由 10% 縮水為 4%）" }]
+            validThrough: "2027-06-30",  // 2026/12/11 查證：官方已延長
+            conditions: [{ tag: "指定管道", text: "需 Gogoro 官網/App/Wallet 刷卡或自扣" }]
         },
         {
             card: "gogoro", title: "GoShare", rate: 15.0, base: 1.0,
             channels: ["goshare"],
-            cap: { spend: 3333, period: "月", text: "每月上限 500 點" }
+            cap: { spend: 3333, period: "月", text: "每月上限 500 點" },
+            validThrough: "2027-06-30"
         },
         {
             card: "gogoro", title: "夥伴通路", rate: 4.0, base: 0.3,
             channels: ["seven", "family", "thsr", "uber", "ubereats", "foodpanda",
                        "klook", "kkday", "mrt", "cosmed", "ikea"],
-            cap: { spend: 2702, period: "單筆", perTx: true, text: "加碼 3.7% 單筆上限 100 點（另有每月 500 點上限）" },
-            conditions: [{ tag: "帳戶任務", text: "當期帳單需設定台新帳戶扣繳 + 啟用數位帳單" }]
+            cap: { spend: 2702, period: "單筆", perTx: true, text: "加碼 3.7% 單筆上限 100 點、每帳單週期上限 500 點" },
+            validThrough: "2027-06-30",
+            conditions: [{ tag: "帳戶任務", text: "當期帳單需設定台新帳戶扣繳 + 啟用數位帳單（結帳日 3 個工作天前）" }]
         },
         {
             card: "gogoro", title: "海外消費", rate: 4.0, scope: "overseas", general: true,
+            validThrough: "2027-06-30",
             conditions: [{ tag: "帳戶任務", text: "0.3% + 3.7% 任務加碼，需台新帳戶扣繳 + 數位帳單" }]
         },
         {
             card: "gogoro", title: "一般消費", rate: 1.0, general: true,
-            excludeCats: ["insurance"]
+            excludeCats: ["insurance"],
+            validThrough: "2027-06-30"
         },
 
         // ===== 玉山 U Bear（2026/9/1 起新制至 2027/2/28；訂閱 10% 已取消）=====
@@ -418,8 +442,20 @@
             card: "ubear", title: "LINE Pay 專案", rate: 5.0, base: 1.0,
             channels: ["linepay"],
             cap: { spend: 10000, period: "月", text: "每月上限 500 點 e point" },
-            validFrom: "2026-09-01", validThrough: "2026-11-30",
+            validFrom: "2026-09-01", validThrough: "2026-11-30",  // 已到期，12 月查證無新檔期
             conditions: [{ tag: "單筆滿500", text: "單筆滿 NT$500 才有 5%；限 2026/9/1–11/30" }]
+        },
+        {
+            // 2026/12/11 更正：數位訂閱 10% 是獨立專案仍在（9 月誤判為取消——
+            // 官方寫「排除於網購回饋」是因為它有自己的 10%，不是取消）
+            card: "ubear", title: "數位訂閱", rate: 10.0, base: 0,
+            channels: ["netflix", "chatgpt", "gemini", "steam", "nintendo", "psn"],
+            cap: { spend: 1000, period: "期", text: "每期上限 100 元；超過上限後該類消費無回饋（已排除於網購與基本回饋）" },
+            validFrom: "2026-09-01", validThrough: "2027-02-28",
+            conditions: [
+                { tag: "原平台直刷", text: "限原平台直接扣款，經 Google Play/PayPal 代扣不算；Gemini 需請款名稱為 Google One/Google Services" },
+                { tag: "前置設定", text: "需帳單 e 化＋玉山帳戶自扣" }
+            ]
         },
         {
             card: "ubear", title: "一般消費", rate: 1.0, general: true,
@@ -432,6 +468,7 @@
         {
             card: "daway", title: "國內消費（GO）", rate: 2.0, base: 0.5, general: true,
             excludeCats: ["insurance"],
+            excludeChannels: ["pxbig"],  // 永豐全行：大全聯列非一般消費不回饋（2026 年度公告）
             cap: { spend: 20000, period: "期", text: "GO 加碼 +1.5% 每期上限 300 點" },
             conditions: [
                 { tag: "需綁LINE Pay", text: "須於消費前成功綁定 LINE Pay 才有加碼點數" },
@@ -451,6 +488,7 @@
         {
             card: "dawho", title: `${SETTINGS.dawhoTier}全通路`, rate: DAWHO.dom, base: 1.0, general: true,
             excludeCats: ["insurance"],
+            excludeChannels: ["pxbig"],  // 永豐全行：大全聯不回饋
             cap: DAWHO.cap ? { spend: DAWHO.cap, period: "月", text: "加碼上限 400 元/月（大戶Plus 1,000 元）" } : null,
             conditions: [
                 { tag: "等級門檻", text: "大戶=當月平均財富 30 萬+，或替代任務擇一（換匯 5,000／信貸扣款／台股成交／新網銀會員）" },
@@ -488,7 +526,8 @@
             card: "bibei", title: "國外一般", rate: 2.0, scope: "overseas", general: true,
             conditions: [{ tag: "外幣回饋", text: "回饋存入外幣帳戶" }]
         },
-        { card: "bibei", title: "國內一般", rate: 1.0, general: true },
+        { card: "bibei", title: "國內一般", rate: 1.0, general: true,
+          excludeChannels: ["pxbig"] },  // 永豐全行：大全聯不回饋
 
         // ===== 中信 LINE Pay 卡（需綁定台灣 LINE Pay 帳號）=====
         {
@@ -497,12 +536,13 @@
             validThrough: "2026-12-31"
         },
         {
-            card: "ctbc", title: "脆自遊海外加碼", rate: 5.0, base: 2.8, scope: "overseas", general: true,
-            cap: { spend: 20454, period: "季", text: "再加碼 2.2% 每季上限 450 點" },
-            validThrough: "2026-09-30",
+            // 2026/12/11 查證：Q4 以「不限國別國外實體店 5%」新檔回歸（10/1–12/31）
+            card: "ctbc", title: "國外實體店 5%（Q4）", rate: 5.0, base: 2.8, scope: "overseas", general: true,
+            cap: { spend: 20455, period: "季", text: "加碼 2.2% 每歸戶上限 450 點" },
+            validFrom: "2026-10-01", validThrough: "2026-12-31",
             conditions: [
-                { tag: "需登錄", text: "每週二開放 3,000 名登錄，額滿向隅" },
-                { tag: "限實體", text: "限海外實體面對面交易；Q4 是否續辦未公告" }
+                { tag: "需登錄", text: "每週二 00:00 開放登錄，每週 3,000 名、總量 2 萬名" },
+                { tag: "限實體", text: "限海外實體面對面交易，不限國別" }
             ]
         },
         {
@@ -534,23 +574,14 @@
 
         // ===== 富邦 J 卡（需電子帳單或自扣，否則 0.5%）=====
         {
-            card: "fubonj", title: "日韓實體加碼", rate: 6.0, base: 3.0, scope: "overseas",
-            cats: ["jp", "kr"],
-            cap: { spend: 33333, period: "季", text: "加碼 3% 每季上限 NT$1,000" },
-            validThrough: "2026-09-30",
+            // 2026/12/11 查證：Q4 補公告，加碼延長至 12/31（各月 20 日起登錄）
+            card: "fubonj", title: "日韓泰實體加碼", rate: 6.0, base: 3.0, scope: "overseas",
+            cats: ["jp", "kr", "th"],
+            cap: { spend: 33333, period: "季", text: "加碼 3% 每季每戶上限 NT$1,000" },
+            validThrough: "2026-12-31",
             conditions: [
-                { tag: "需登錄", text: "每月 20 日 16:00 開放 2 萬名" },
-                { tag: "單筆滿千", text: "單筆滿 NT$1,000 才有加碼，小額只有基礎 3%" }
-            ]
-        },
-        {
-            card: "fubonj", title: "泰國實體加碼", rate: 6.0, base: 3.0, scope: "overseas",
-            cats: ["th"],
-            cap: { spend: 33333, period: "季", text: "1%+5%，加碼每季上限與日韓共用" },
-            validThrough: "2026-09-30",
-            conditions: [
-                { tag: "需登錄", text: "每月 20 日 16:00 開放 2 萬名" },
-                { tag: "單筆滿千", text: "單筆滿 NT$1,000 才有加碼" }
+                { tag: "需登錄", text: "Q4 各月 20 日 16:00 起開放登錄（每月 2 萬名、每季 6 萬名，每季登錄一次即可）" },
+                { tag: "單筆滿千", text: "限實體面對面單筆滿 NT$1,000，小額只有基礎 3%" }
             ]
         },
         {
@@ -562,11 +593,11 @@
         {
             card: "fubonj", title: "日本交通卡儲值", rate: 10.0, base: 3.0,
             channels: ["suica"],
-            cap: { spend: 2857, period: "季", text: "加碼每季上限 NT$200" },
-            validThrough: "2026-09-30",
+            cap: { spend: 2857, period: "季", text: "加碼 7% 每戶上限 NT$200" },
+            validThrough: "2026-12-31",  // Q4 補公告延長
             conditions: [
-                { tag: "Apple Pay", text: "限 Apple Pay 綁卡儲值，單筆滿 NT$2,000" },
-                { tag: "需登錄", text: "需登錄" }
+                { tag: "Apple Pay", text: "限 Apple Pay 綁 Suica/PASMO/ICOCA 儲值，單筆滿 NT$2,000" },
+                { tag: "需登錄", text: "Q4 各月 18 日起開放登錄（每月 1 萬名）" }
             ]
         },
         {
@@ -594,7 +625,7 @@
             channels: ["shopee"],
             excludeCats: ["delivery", "mobilepay"],
             cap: { spend: 29600, period: "期", text: "加碼 3% 每期上限 888 點" },
-            validThrough: "2026-12-31",  // 官方公告：辦法不變展延至 12/31
+            validThrough: "2027-03-31",  // 官方公告：辦法不變再展延至 2027/3/31
             conditions: [
                 { tag: "限直刷", text: "限實體卡/卡號直接結帳；LINE Pay、街口、Apple Pay 等僅 0.88%" },
                 { tag: "排除外送", text: "餐飲排除 foodpanda、Uber Eats" },
@@ -604,7 +635,7 @@
         {
             card: "hsbc", title: "一般消費", rate: 0.88, general: true, scope: "any",
             excludeCats: ["insurance", "eu", "mobilepay"],
-            validThrough: "2026-12-31",
+            validThrough: "2027-03-31",
             conditions: [{ tag: "排除歐英", text: "歐盟 27 國＋英國實體交易不回饋；第三方支付僅 0.88%" }]
         },
 
@@ -650,7 +681,7 @@
 
     const CARD_RULES = {
         meta: {
-            updated: "2026-09-30",
+            updated: "2026-12-11",
             settings: SETTINGS,
             settingsText: `試算假設：CUBE Level ${SETTINGS.cubeLevel}、DAWHO ${SETTINGS.dawhoTier}、DAWAY ${SETTINGS.dawayTier}、Only LV${SETTINGS.onlyLevel}（可在 rules.js 調整）`
         },
